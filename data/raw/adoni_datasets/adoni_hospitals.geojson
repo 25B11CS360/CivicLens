@@ -1,0 +1,1085 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.2823676,
+          15.6207094
+        ]
+      },
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 6761066116,
+        "name": "Desai Nursing Home",
+        "amenity": "hospital",
+        "healthcare": "",
+        "operator": "",
+        "operator_type": "",
+        "phone": "253703",
+        "website": "",
+        "addr_street": "",
+        "addr_city": "",
+        "addr_postcode": "518301",
+        "opening_hours": "24/7",
+        "emergency": "",
+        "beds": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.2852302,
+          15.6306698
+        ]
+      },
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 6768265316,
+        "name": "Aditya Nursing Home",
+        "amenity": "hospital",
+        "healthcare": "",
+        "operator": "",
+        "operator_type": "",
+        "phone": "08512231006; 230792;",
+        "website": "https://www.adityanursinghome.com/",
+        "addr_street": "",
+        "addr_city": "",
+        "addr_postcode": "518302",
+        "opening_hours": "24/7",
+        "emergency": "",
+        "beds": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.2782974,
+          15.6210956
+        ]
+      },
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 6782151648,
+        "name": "Krishna Hospital - Kurnool",
+        "amenity": "hospital",
+        "healthcare": "",
+        "operator": "",
+        "operator_type": "",
+        "phone": "8512250739",
+        "website": "",
+        "addr_street": "",
+        "addr_city": "",
+        "addr_postcode": "518301",
+        "opening_hours": "24/7",
+        "emergency": "",
+        "beds": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.2685603,
+          15.6241774
+        ]
+      },
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 7813207032,
+        "name": "Padmavathi Hospital",
+        "amenity": "hospital",
+        "healthcare": "",
+        "operator": "",
+        "operator_type": "",
+        "phone": "",
+        "website": "",
+        "addr_street": "",
+        "addr_city": "",
+        "addr_postcode": "518301",
+        "opening_hours": "",
+        "emergency": "",
+        "beds": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.280682,
+          15.621732
+        ]
+      },
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 7813207033,
+        "name": "Sanjeevi Poly Clinic",
+        "amenity": "clinic",
+        "healthcare": "",
+        "operator": "",
+        "operator_type": "",
+        "phone": "",
+        "website": "",
+        "addr_street": "",
+        "addr_city": "",
+        "addr_postcode": "518301",
+        "opening_hours": "",
+        "emergency": "",
+        "beds": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.276432,
+          15.6253466
+        ]
+      },
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 7813207034,
+        "name": "Usha Sree Hospital",
+        "amenity": "hospital",
+        "healthcare": "",
+        "operator": "",
+        "operator_type": "",
+        "phone": "",
+        "website": "",
+        "addr_street": "",
+        "addr_city": "",
+        "addr_postcode": "518301",
+        "opening_hours": "",
+        "emergency": "",
+        "beds": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.268992,
+          15.62324
+        ]
+      },
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 7813207041,
+        "name": "Government Hospital",
+        "amenity": "hospital",
+        "healthcare": "",
+        "operator": "",
+        "operator_type": "",
+        "phone": "",
+        "website": "",
+        "addr_street": "",
+        "addr_city": "",
+        "addr_postcode": "518301",
+        "opening_hours": "",
+        "emergency": "",
+        "beds": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.281625,
+          15.620085
+        ]
+      },
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 7813207049,
+        "name": "Sai Kiran Polyclinic",
+        "amenity": "clinic",
+        "healthcare": "",
+        "operator": "",
+        "operator_type": "",
+        "phone": "",
+        "website": "",
+        "addr_street": "",
+        "addr_city": "",
+        "addr_postcode": "518301",
+        "opening_hours": "",
+        "emergency": "",
+        "beds": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.2768782,
+          15.6225433
+        ]
+      },
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 7813207051,
+        "name": "Sree Sai Krishna Eye Hospital",
+        "amenity": "hospital",
+        "healthcare": "",
+        "operator": "",
+        "operator_type": "",
+        "phone": "",
+        "website": "",
+        "addr_street": "",
+        "addr_city": "",
+        "addr_postcode": "518301",
+        "opening_hours": "",
+        "emergency": "",
+        "beds": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.2816262,
+          15.6221229
+        ]
+      },
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 7813207056,
+        "name": "Holy Evan's ENT Hospital",
+        "amenity": "hospital",
+        "healthcare": "",
+        "operator": "",
+        "operator_type": "",
+        "phone": "",
+        "website": "",
+        "addr_street": "",
+        "addr_city": "",
+        "addr_postcode": "518301",
+        "opening_hours": "",
+        "emergency": "",
+        "beds": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.2795119,
+          15.6236461
+        ]
+      },
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 7813207057,
+        "name": "Prasad ENT Care",
+        "amenity": "clinic",
+        "healthcare": "",
+        "operator": "",
+        "operator_type": "",
+        "phone": "",
+        "website": "",
+        "addr_street": "",
+        "addr_city": "",
+        "addr_postcode": "518301",
+        "opening_hours": "",
+        "emergency": "",
+        "beds": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.2766129,
+          15.6225109
+        ]
+      },
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 7813207059,
+        "name": "Priya Eye Clinic",
+        "amenity": "clinic",
+        "healthcare": "",
+        "operator": "",
+        "operator_type": "",
+        "phone": "",
+        "website": "",
+        "addr_street": "",
+        "addr_city": "",
+        "addr_postcode": "518301",
+        "opening_hours": "",
+        "emergency": "",
+        "beds": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.2837957,
+          15.6292852
+        ]
+      },
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 7813207060,
+        "name": "Shakti Nursing Home",
+        "amenity": "hospital",
+        "healthcare": "",
+        "operator": "",
+        "operator_type": "",
+        "phone": "",
+        "website": "",
+        "addr_street": "",
+        "addr_city": "",
+        "addr_postcode": "518301",
+        "opening_hours": "",
+        "emergency": "",
+        "beds": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.275027,
+          15.622471
+        ]
+      },
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 7813207063,
+        "name": "Radhalakshmi Children's Nursing Home",
+        "amenity": "hospital",
+        "healthcare": "",
+        "operator": "",
+        "operator_type": "",
+        "phone": "",
+        "website": "",
+        "addr_street": "",
+        "addr_city": "",
+        "addr_postcode": "518301",
+        "opening_hours": "",
+        "emergency": "",
+        "beds": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.2798736,
+          15.6233308
+        ]
+      },
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 7813207065,
+        "name": "Noble Care Hospitals",
+        "amenity": "hospital",
+        "healthcare": "",
+        "operator": "",
+        "operator_type": "",
+        "phone": "",
+        "website": "",
+        "addr_street": "",
+        "addr_city": "",
+        "addr_postcode": "518301",
+        "opening_hours": "",
+        "emergency": "",
+        "beds": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.28411,
+          15.619095
+        ]
+      },
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 7813207067,
+        "name": "Sree Teja Nursing Home",
+        "amenity": "hospital",
+        "healthcare": "",
+        "operator": "",
+        "operator_type": "",
+        "phone": "",
+        "website": "",
+        "addr_street": "",
+        "addr_city": "",
+        "addr_postcode": "518301",
+        "opening_hours": "",
+        "emergency": "",
+        "beds": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.282467,
+          15.619524
+        ]
+      },
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 7813207068,
+        "name": "Vamshi Chaitanya Nursing Home",
+        "amenity": "hospital",
+        "healthcare": "",
+        "operator": "",
+        "operator_type": "",
+        "phone": "",
+        "website": "",
+        "addr_street": "",
+        "addr_city": "",
+        "addr_postcode": "518301",
+        "opening_hours": "",
+        "emergency": "",
+        "beds": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.28161,
+          15.622151
+        ]
+      },
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 7813207077,
+        "name": "Ojas Ayurveda And Panchakarma Hospital",
+        "amenity": "hospital",
+        "healthcare": "",
+        "operator": "",
+        "operator_type": "",
+        "phone": "",
+        "website": "",
+        "addr_street": "",
+        "addr_city": "",
+        "addr_postcode": "518301",
+        "opening_hours": "",
+        "emergency": "",
+        "beds": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.281412,
+          15.622247
+        ]
+      },
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 7813207083,
+        "name": "Aswini Priya Nursing Home",
+        "amenity": "hospital",
+        "healthcare": "",
+        "operator": "",
+        "operator_type": "",
+        "phone": "",
+        "website": "",
+        "addr_street": "",
+        "addr_city": "",
+        "addr_postcode": "518301",
+        "opening_hours": "",
+        "emergency": "",
+        "beds": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.277419,
+          15.623102
+        ]
+      },
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 7813207084,
+        "name": "Mother and Child Hospital",
+        "amenity": "hospital",
+        "healthcare": "",
+        "operator": "",
+        "operator_type": "",
+        "phone": "",
+        "website": "",
+        "addr_street": "",
+        "addr_city": "",
+        "addr_postcode": "518301",
+        "opening_hours": "",
+        "emergency": "",
+        "beds": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.277761,
+          15.620999
+        ]
+      },
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 7813207085,
+        "name": "Krishna Gopal Hospital",
+        "amenity": "hospital",
+        "healthcare": "",
+        "operator": "",
+        "operator_type": "",
+        "phone": "",
+        "website": "",
+        "addr_street": "",
+        "addr_city": "",
+        "addr_postcode": "518301",
+        "opening_hours": "",
+        "emergency": "",
+        "beds": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.28085,
+          15.626017
+        ]
+      },
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 7813207086,
+        "name": "Devi Nursing Home",
+        "amenity": "hospital",
+        "healthcare": "",
+        "operator": "",
+        "operator_type": "",
+        "phone": "",
+        "website": "",
+        "addr_street": "",
+        "addr_city": "",
+        "addr_postcode": "518301",
+        "opening_hours": "",
+        "emergency": "",
+        "beds": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.278682,
+          15.622435
+        ]
+      },
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 7813207088,
+        "name": "Sai Nursing Home",
+        "amenity": "hospital",
+        "healthcare": "",
+        "operator": "",
+        "operator_type": "",
+        "phone": "",
+        "website": "",
+        "addr_street": "",
+        "addr_city": "",
+        "addr_postcode": "518301",
+        "opening_hours": "",
+        "emergency": "",
+        "beds": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.281613,
+          15.622279
+        ]
+      },
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 7813207090,
+        "name": "Pooja Nursing Home",
+        "amenity": "hospital",
+        "healthcare": "",
+        "operator": "",
+        "operator_type": "",
+        "phone": "",
+        "website": "",
+        "addr_street": "",
+        "addr_city": "",
+        "addr_postcode": "518301",
+        "opening_hours": "",
+        "emergency": "",
+        "beds": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.278503,
+          15.62241
+        ]
+      },
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 7813207092,
+        "name": "Akshara Clinic",
+        "amenity": "clinic",
+        "healthcare": "",
+        "operator": "",
+        "operator_type": "",
+        "phone": "",
+        "website": "",
+        "addr_street": "",
+        "addr_city": "",
+        "addr_postcode": "518301",
+        "opening_hours": "",
+        "emergency": "",
+        "beds": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.275793,
+          15.632103
+        ]
+      },
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 7813207093,
+        "name": "Dr. Mallikarjuna First Aid Centre",
+        "amenity": "clinic",
+        "healthcare": "",
+        "operator": "",
+        "operator_type": "",
+        "phone": "",
+        "website": "",
+        "addr_street": "",
+        "addr_city": "",
+        "addr_postcode": "518301",
+        "opening_hours": "",
+        "emergency": "",
+        "beds": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.276132,
+          15.625632
+        ]
+      },
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 7813207095,
+        "name": "H.R. Hospital",
+        "amenity": "hospital",
+        "healthcare": "",
+        "operator": "",
+        "operator_type": "",
+        "phone": "",
+        "website": "",
+        "addr_street": "",
+        "addr_city": "",
+        "addr_postcode": "518301",
+        "opening_hours": "",
+        "emergency": "",
+        "beds": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.2695643,
+          15.6217918
+        ]
+      },
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 7813207097,
+        "name": "Vijay Ortho & Trauma Clinic",
+        "amenity": "clinic",
+        "healthcare": "",
+        "operator": "",
+        "operator_type": "",
+        "phone": "",
+        "website": "",
+        "addr_street": "",
+        "addr_city": "",
+        "addr_postcode": "518301",
+        "opening_hours": "",
+        "emergency": "",
+        "beds": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.2824348,
+          15.6215255
+        ]
+      },
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 7813207098,
+        "name": "Dr. Rajeswari",
+        "amenity": "doctors",
+        "healthcare": "",
+        "operator": "",
+        "operator_type": "",
+        "phone": "",
+        "website": "",
+        "addr_street": "",
+        "addr_city": "",
+        "addr_postcode": "518301",
+        "opening_hours": "",
+        "emergency": "",
+        "beds": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.279977,
+          15.622801
+        ]
+      },
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 7813207100,
+        "name": "Sasha Nursing Home",
+        "amenity": "hospital",
+        "healthcare": "",
+        "operator": "",
+        "operator_type": "",
+        "phone": "",
+        "website": "",
+        "addr_street": "",
+        "addr_city": "",
+        "addr_postcode": "518301",
+        "opening_hours": "",
+        "emergency": "",
+        "beds": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.271728,
+          15.626443
+        ]
+      },
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 7813207101,
+        "name": "Cure Well Hospital",
+        "amenity": "hospital",
+        "healthcare": "",
+        "operator": "",
+        "operator_type": "",
+        "phone": "",
+        "website": "",
+        "addr_street": "",
+        "addr_city": "",
+        "addr_postcode": "518301",
+        "opening_hours": "",
+        "emergency": "",
+        "beds": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.2870194,
+          15.633745
+        ]
+      },
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 7813207102,
+        "name": "Dr. Md. Abdul Kaleem",
+        "amenity": "doctors",
+        "healthcare": "",
+        "operator": "",
+        "operator_type": "",
+        "phone": "",
+        "website": "",
+        "addr_street": "",
+        "addr_city": "",
+        "addr_postcode": "518301",
+        "opening_hours": "",
+        "emergency": "",
+        "beds": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.281056,
+          15.626425
+        ]
+      },
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 7813207107,
+        "name": "Dr. Gopinat Children Hospital",
+        "amenity": "hospital",
+        "healthcare": "",
+        "operator": "",
+        "operator_type": "",
+        "phone": "",
+        "website": "",
+        "addr_street": "",
+        "addr_city": "",
+        "addr_postcode": "518301",
+        "opening_hours": "",
+        "emergency": "",
+        "beds": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.285194,
+          15.616816
+        ]
+      },
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 7813207108,
+        "name": "JS Clinic",
+        "amenity": "clinic",
+        "healthcare": "",
+        "operator": "",
+        "operator_type": "",
+        "phone": "",
+        "website": "",
+        "addr_street": "",
+        "addr_city": "",
+        "addr_postcode": "518301",
+        "opening_hours": "",
+        "emergency": "",
+        "beds": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.2775382,
+          15.6236805
+        ]
+      },
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 7813207110,
+        "name": "Gouse Hospital",
+        "amenity": "hospital",
+        "healthcare": "",
+        "operator": "",
+        "operator_type": "",
+        "phone": "",
+        "website": "",
+        "addr_street": "",
+        "addr_city": "",
+        "addr_postcode": "518301",
+        "opening_hours": "",
+        "emergency": "",
+        "beds": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.282699,
+          15.619807
+        ]
+      },
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 7813207117,
+        "name": "Vijaya Lakshmi Nursing Home",
+        "amenity": "hospital",
+        "healthcare": "",
+        "operator": "",
+        "operator_type": "",
+        "phone": "",
+        "website": "",
+        "addr_street": "",
+        "addr_city": "",
+        "addr_postcode": "518301",
+        "opening_hours": "",
+        "emergency": "",
+        "beds": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.281619,
+          15.622462
+        ]
+      },
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 7813207118,
+        "name": "Chekuri Nursing Home",
+        "amenity": "hospital",
+        "healthcare": "",
+        "operator": "",
+        "operator_type": "",
+        "phone": "",
+        "website": "",
+        "addr_street": "",
+        "addr_city": "",
+        "addr_postcode": "518301",
+        "opening_hours": "",
+        "emergency": "",
+        "beds": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.2801314,
+          15.6231264
+        ]
+      },
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 7813207122,
+        "name": "Balaji Nursing Home",
+        "amenity": "hospital",
+        "healthcare": "",
+        "operator": "",
+        "operator_type": "",
+        "phone": "",
+        "website": "",
+        "addr_street": "",
+        "addr_city": "",
+        "addr_postcode": "518301",
+        "opening_hours": "",
+        "emergency": "",
+        "beds": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.2777508,
+          15.621667
+        ]
+      },
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 13260754781,
+        "name": "madhu hospital",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "operator": "",
+        "operator_type": "",
+        "phone": "",
+        "website": "",
+        "addr_street": "",
+        "addr_city": "",
+        "addr_postcode": "",
+        "opening_hours": "",
+        "emergency": "",
+        "beds": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.2779726,
+          15.6214519
+        ]
+      },
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 13260754782,
+        "name": "Bavana Hospital",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "operator": "",
+        "operator_type": "",
+        "phone": "",
+        "website": "",
+        "addr_street": "",
+        "addr_city": "",
+        "addr_postcode": "",
+        "opening_hours": "",
+        "emergency": "",
+        "beds": ""
+      }
+    }
+  ]
+}

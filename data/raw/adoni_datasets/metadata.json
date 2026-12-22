@@ -1,0 +1,15 @@
+{
+  "region": "Adoni, Adoni Mandal, Kurnool District, Andhra Pradesh, 518301, India",
+  "bbox_swne": [
+    15.5861417,
+    77.2323701,
+    15.6661417,
+    77.3123701
+  ],
+  "counts": {
+    "roads": 2101,
+    "hospitals_and_clinics": 40,
+    "schools_and_colleges": 12
+  },
+  "source": "OpenStreetMap via Overpass API"
+}

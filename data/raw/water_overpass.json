@@ -1,0 +1,19 @@
+{
+  "source": "OpenStreetMap via Overpass API",
+  "endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+  "queried_on": "2026-12-22",
+  "bbox_swne": [15.5861417, 77.2323701, 15.6661417, 77.3123701],
+  "note": "Supplementary water-infrastructure snapshot. The supplied adoni_datasets.zip has no water layer.",
+  "elements": [
+    { "type": "node", "id": 4490258827, "lat": 15.6213591, "lon": 77.2722812, "tags": { "man_made": "water_tower" } },
+    { "type": "way", "id": 1258405035, "center": { "lat": 15.6220209, "lon": 77.283209 }, "tags": { "man_made": "water_tower" } },
+    { "type": "way", "id": 1258405036, "center": { "lat": 15.627046, "lon": 77.266222 }, "tags": { "man_made": "water_tower" } },
+    { "type": "way", "id": 1445351379, "center": { "lat": 15.6387537, "lon": 77.2868123 }, "tags": { "man_made": "storage_tank" } },
+    { "type": "way", "id": 1445351380, "center": { "lat": 15.6384409, "lon": 77.286422 }, "tags": { "man_made": "storage_tank" } },
+    { "type": "way", "id": 1475564616, "center": { "lat": 15.6376463, "lon": 77.2894626 }, "tags": { "natural": "water", "water": "pond" } },
+    { "type": "way", "id": 1169711202, "center": { "lat": 15.6443425, "lon": 77.2846998 }, "tags": { "natural": "water" } },
+    { "type": "way", "id": 1349559044, "center": { "lat": 15.642678, "lon": 77.2759628 }, "tags": { "natural": "water", "water": "pond" } },
+    { "type": "way", "id": 1349559048, "center": { "lat": 15.6460597, "lon": 77.2755492 }, "tags": { "natural": "water", "water": "pond" } },
+    { "type": "way", "id": 117037539, "center": { "lat": 15.664693, "lon": 77.2397232 }, "tags": { "natural": "water" } }
+  ]
+}
