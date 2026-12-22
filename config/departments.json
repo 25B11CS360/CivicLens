@@ -1,0 +1,91 @@
+{
+  "departments": [
+    {
+      "department_id": "DEP-PWD",
+      "name": "Public Works Department",
+      "short_name": "PWD",
+      "sector": "Roads & Infrastructure",
+      "aliases": [
+        "public works",
+        "public works department",
+        "pwd",
+        "roads and buildings",
+        "roads & buildings",
+        "r&b",
+        "r and b",
+        "roads",
+        "road network",
+        "highways"
+      ]
+    },
+    {
+      "department_id": "DEP-HLT",
+      "name": "Health Department",
+      "short_name": "Health",
+      "sector": "Health",
+      "aliases": [
+        "health",
+        "health department",
+        "medical and health",
+        "medical & health",
+        "health and family welfare",
+        "health & family welfare",
+        "hospitals",
+        "health facilities"
+      ]
+    },
+    {
+      "department_id": "DEP-EDU",
+      "name": "Education Department",
+      "short_name": "Education",
+      "sector": "Education",
+      "aliases": [
+        "education",
+        "education department",
+        "school education",
+        "schools",
+        "colleges",
+        "educational institutions"
+      ]
+    },
+    {
+      "department_id": "DEP-MUN",
+      "name": "Municipal Administration",
+      "short_name": "Municipality",
+      "sector": "Urban Services",
+      "aliases": [
+        "municipal administration",
+        "municipality",
+        "municipal corporation",
+        "adoni municipality",
+        "urban local body",
+        "ulb"
+      ]
+    },
+    {
+      "department_id": "DEP-WTR",
+      "name": "Water Resources Department",
+      "short_name": "Water Resources",
+      "sector": "Water",
+      "aliases": [
+        "water resources",
+        "water resources department",
+        "irrigation",
+        "water works",
+        "water supply"
+      ]
+    },
+    {
+      "department_id": "DEP-FIN",
+      "name": "Finance & Budget",
+      "short_name": "Finance",
+      "sector": "Public Finance",
+      "aliases": [
+        "finance",
+        "finance department",
+        "budget",
+        "treasury"
+      ]
+    }
+  ]
+}

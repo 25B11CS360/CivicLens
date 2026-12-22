@@ -1,0 +1,33 @@
+{
+  "_comment": "TEMPLATE: An HTTP-hosted municipal CSV/XLSX/JSON/GeoJSON file. Copy into config/sources.json, enable, and replace placeholders. The downloader retries and falls back to the latest cached snapshot in data/raw/_cache. Disabled and NOT ingested.",
+  "sources": [
+    {
+      "dataset_id": "my_municipal_file",
+      "title": "Example municipal portal file",
+      "description": "A CSV, XLSX, JSON or GeoJSON file published on a municipal portal.",
+      "enabled": false,
+      "url": "https://municipality.example.gov.in/data/works.xlsx",
+      "source_format": "xlsx",
+      "sheet_name": 0,
+      "timeout_seconds": 30,
+      "max_retries": 3,
+      "department_id": "DEP-MUN",
+      "location_id": "LOC-AP-KUR-ADONI",
+      "sector": "Urban Services",
+      "source_name": "Example Municipality",
+      "source_url": "https://municipality.example.gov.in/data/works.xlsx",
+      "license": "Verify on the municipal portal",
+      "update_frequency_days": 30,
+      "id_strategy": "auto",
+      "field_map": {
+        "name": "work_name",
+        "category": "work_type",
+        "source_updated_at": "last_updated"
+      },
+      "required": ["source_record_id", "category", "latitude", "longitude"],
+      "recommended": ["name", "status", "source_updated_at"],
+      "date_dayfirst": true,
+      "notes": "Department and location come from this reviewed source-level mapping. To map by row instead, split the file into one source per location and use the matching location_id."
+    }
+  ]
+}

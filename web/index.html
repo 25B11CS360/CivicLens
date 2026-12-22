@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="CivicLens Data Integration Hub - collect, clean, standardise and link local government datasets.">
+  <meta name="theme-color" content="#0B1F3A">
+  <title>CivicLens · Data Integration Hub</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230B1F3A'/%3E%3Ccircle cx='30' cy='30' r='13' fill='none' stroke='%2300B8D9' stroke-width='5'/%3E%3Cpath d='M40 40l12 12' stroke='%2300B8D9' stroke-width='6' stroke-linecap='round'/%3E%3Ccircle cx='30' cy='30' r='4' fill='%23fff'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#overview" data-tab-link="overview" aria-label="CivicLens Data Integration Hub home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40" role="img"><circle cx="18" cy="18" r="9.5" fill="none" stroke="#00B8D9" stroke-width="3.4"/><path d="M25.5 25.5L34 34" stroke="#00B8D9" stroke-width="4" stroke-linecap="round"/><circle cx="18" cy="18" r="3" fill="#fff"/><path d="M12.5 14.5c1.5-2.5 4-4 7-4" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" opacity=".75"/></svg>
+        </span>
+        <span class="brand-text">
+          <strong>CivicLens</strong>
+          <span>Data Integration Hub</span>
+        </span>
+      </a>
+
+      <nav class="topnav" aria-label="Primary navigation">
+        <button class="nav-item is-active" type="button" data-tab="overview" aria-current="page">Overview</button>
+        <button class="nav-item" type="button" data-tab="quality">Datasets &amp; quality</button>
+        <button class="nav-item" type="button" data-tab="explorer">Record explorer</button>
+      </nav>
+
+      <div class="topbar-actions">
+        <a class="btn btn-ghost btn-sm" href="/docs" target="_blank" rel="noopener">
+          <span class="btn-icon" data-icon="code"></span> API docs
+        </a>
+        <a class="btn btn-primary btn-sm" href="/api/export/records.csv" id="top-download">
+          <span class="btn-icon" data-icon="download"></span> Download CSV
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="page">
+    <div id="loading" class="loading-screen" role="status" aria-live="polite">
+      <div class="loading-mark" aria-hidden="true"><span></span><span></span><span></span></div>
+      <strong>Loading the integrated data layer</strong>
+      <p>Reading records, quality checks and linkage keys&hellip;</p>
+    </div>
+
+    <div id="fatal" class="fatal-card hidden" role="alert">
+      <div class="fatal-icon" data-icon="alert"></div>
+      <div>
+        <h1>No integrated dataset is available yet</h1>
+        <p id="fatal-message">The API could not read a built database. Build it once, then reload this page.</p>
+        <pre><code>python -m civiclens build
+python -m civiclens serve</code></pre>
+        <button class="btn btn-primary" type="button" id="fatal-retry">Retry</button>
+      </div>
+    </div>
+
+    <div id="content" class="hidden">
+      <!-- Hero -->
+      <section class="hero overview-only" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <span class="kicker"><span class="kicker-dot"></span> Module 01 · Unified Data Collection &amp; Integration</span>
+          <h1 id="hero-title">One trusted data layer for <span>local decisions.</span></h1>
+          <p class="hero-lede">Government datasets arrive scattered, duplicated and differently named. CivicLens collects them, cleans every row, standardises departments, locations and dates, and links everything through reviewed IDs.</p>
+          <div class="hero-tags" aria-label="Technology">
+            <span class="hero-tag">Python</span>
+            <span class="hero-tag">Pandas</span>
+            <span class="hero-tag">REST API</span>
+            <span class="hero-tag">SQLite</span>
+            <span class="hero-tag">FastAPI</span>
+            <span class="hero-tag">GeoJSON</span>
+          </div>
+        </div>
+        <div class="hero-panel" aria-label="Pipeline status">
+          <div class="hero-panel-head">
+            <span>Latest integration run</span>
+            <span class="live-pill"><span></span> Ready</span>
+          </div>
+          <ol class="pipeline-list" id="hero-pipeline"></ol>
+          <div class="hero-run-id" id="hero-run-id"></div>
+        </div>
+      </section>
+
+      <!-- Provenance / pilot note -->
+      <section id="pilot-banner" class="pilot-banner overview-only" aria-label="Dataset provenance"></section>
+
+      <!-- OVERVIEW -->
+      <section id="tab-overview" class="tab-panel" aria-label="Integration overview">
+        <div id="kpi-grid" class="kpi-grid"></div>
+
+        <div class="overview-layout">
+          <article class="card map-card">
+            <div class="card-head map-head">
+              <div>
+                <span class="eyebrow">Linked local profile</span>
+                <h2 id="map-title">Adoni at a glance</h2>
+                <p class="card-sub" id="map-sub">Every dot and line is one integrated record, plotted from its geometry.</p>
+              </div>
+              <div class="map-actions">
+                <button class="icon-btn" type="button" id="map-zoom-in" aria-label="Zoom in" title="Zoom in">+</button>
+                <button class="icon-btn" type="button" id="map-zoom-out" aria-label="Zoom out" title="Zoom out">&minus;</button>
+                <button class="icon-btn icon-btn-wide" type="button" id="map-reset" title="Reset view">Reset</button>
+              </div>
+            </div>
+            <div class="layer-row" id="map-layers" role="group" aria-label="Map layers"></div>
+            <div class="map-wrap" id="map-wrap">
+              <svg id="pilot-map" class="pilot-map" viewBox="0 0 800 470" role="img" aria-labelledby="map-title map-sub" preserveAspectRatio="xMidYMid meet"></svg>
+              <div id="map-tooltip" class="map-tooltip hidden" role="status"></div>
+              <div id="map-empty" class="map-empty hidden">No plottable records in this location.</div>
+            </div>
+            <div class="map-foot">
+              <div class="legend" id="map-legend"></div>
+              <span class="map-bounds" id="map-bounds"></span>
+            </div>
+            <p class="map-note" id="map-note"></p>
+          </article>
+
+          <div class="side-stack">
+            <article class="card dept-card">
+              <div class="card-head">
+                <div>
+                  <span class="eyebrow">Joined by department ID</span>
+                  <h2>Departments</h2>
+                </div>
+                <span class="count-chip" id="dept-count-chip"></span>
+              </div>
+              <div id="dept-list" class="dept-list"></div>
+              <p class="micro-note">Select a department to explore its records.</p>
+            </article>
+
+            <article class="card run-card">
+              <div class="card-head">
+                <div>
+                  <span class="eyebrow">Inside the run</span>
+                  <h2>From raw rows to linked records</h2>
+                </div>
+              </div>
+              <div id="run-funnel" class="funnel"></div>
+            </article>
+          </div>
+        </div>
+
+        <div class="overview-bottom">
+          <article class="card schema-card">
+            <div class="card-head">
+              <div>
+                <span class="eyebrow">Integration model</span>
+                <h2>How the datasets are connected</h2>
+                <p class="card-sub">One canonical records table joins departments and locations using stable, reviewed IDs. Unknown names are never guessed into a match.</p>
+              </div>
+            </div>
+            <div class="join-diagram" aria-label="Join keys">
+              <div class="join-node">
+                <span class="join-node-icon" data-icon="building"></span>
+                <div><small>departments</small><strong>department_id</strong><span>PWD · Health · Education</span></div>
+              </div>
+              <div class="join-link"><span>1 &rarr; many</span></div>
+              <div class="join-node join-node-main">
+                <span class="join-node-icon" data-icon="database"></span>
+                <div><small>records</small><strong>record_id</strong><span>dataset_id : source_record_id</span></div>
+              </div>
+              <div class="join-link"><span>many &larr; 1</span></div>
+              <div class="join-node">
+                <span class="join-node-icon" data-icon="pin"></span>
+                <div><small>locations</small><strong>location_id</strong><span>LOC-AP-KUR-ADONI</span></div>
+              </div>
+            </div>
+            <div class="key-chips">
+              <span class="key-chip"><b>Primary key</b> record_id</span>
+              <span class="key-chip"><b>Foreign keys</b> department_id · location_id</span>
+              <span class="key-chip"><b>Traceability</b> source_record_id · source URL · license · ingested_at</span>
+            </div>
+          </article>
+
+          <article class="card api-card">
+            <div class="card-head">
+              <div>
+                <span class="eyebrow">Reusable by the next modules</span>
+                <h2>Query the integrated layer</h2>
+              </div>
+            </div>
+            <div class="endpoint-list" id="endpoint-list"></div>
+            <div class="api-card-foot">
+              <a class="text-link" href="/docs" target="_blank" rel="noopener">Explore the OpenAPI docs <span data-icon="arrow"></span></a>
+              <span class="micro-note">JSON · CSV · GeoJSON exports</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- QUALITY -->
+      <section id="tab-quality" class="tab-panel hidden" aria-label="Datasets and quality">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Datasets &amp; quality</span>
+            <h2>What the data can — and cannot — tell us</h2>
+            <p>Every dataset keeps its source, license and update cycle. Missing fields, unknown dates and quarantined rows stay visible instead of being hidden.</p>
+          </div>
+          <a class="btn btn-outline btn-sm" href="/api/quality" target="_blank" rel="noopener"><span class="btn-icon" data-icon="code"></span> Quality JSON</a>
+        </div>
+        <div id="quality-summary" class="quality-summary"></div>
+        <div class="quality-layout">
+          <div id="quality-datasets" class="quality-datasets"></div>
+          <aside class="quality-aside">
+            <article class="card alerts-card">
+              <div class="card-head">
+                <div><span class="eyebrow">Review queue</span><h2>Quality alerts</h2></div>
+                <span class="count-chip" id="alerts-count"></span>
+              </div>
+              <div id="quality-alerts" class="alert-list"></div>
+            </article>
+            <article class="card gaps-card">
+              <div class="card-head">
+                <div><span class="eyebrow">Largest gaps</span><h2>Weakest fields</h2></div>
+              </div>
+              <div id="weakest-fields" class="weak-list"></div>
+            </article>
+          </aside>
+        </div>
+        <article class="card rejected-card">
+          <div class="card-head">
+            <div>
+              <span class="eyebrow">Quarantine</span>
+              <h2>Rows removed from the clean layer</h2>
+              <p class="card-sub">Incomplete or invalid rows are kept here with the exact reasons and raw payload, so nothing is silently dropped.</p>
+            </div>
+            <a class="btn btn-outline btn-sm" href="/api/rejected" target="_blank" rel="noopener"><span class="btn-icon" data-icon="code"></span> Rejected JSON</a>
+          </div>
+          <div id="rejected-content"></div>
+        </article>
+      </section>
+
+      <!-- EXPLORER -->
+      <section id="tab-explorer" class="tab-panel hidden" aria-label="Record explorer">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Record explorer</span>
+            <h2>Search the integrated records</h2>
+            <p>Filter across every dataset and department. Open any row to see its linkage IDs, cleaned fields, attributes, quality flags and geometry.</p>
+          </div>
+          <div class="section-actions">
+            <a class="btn btn-outline btn-sm" id="export-csv" href="/api/export/records.csv"><span class="btn-icon" data-icon="download"></span> CSV</a>
+            <a class="btn btn-outline btn-sm" id="export-json" href="/api/export/records.json" target="_blank" rel="noopener"><span class="btn-icon" data-icon="download"></span> JSON</a>
+          </div>
+        </div>
+
+        <article class="card explorer-card">
+          <div class="filter-bar">
+            <label class="search-field" for="record-search">
+              <span class="search-icon" data-icon="search"></span>
+              <input id="record-search" type="search" autocomplete="off" placeholder="Search name, category, address or source ID&hellip;" aria-label="Search records">
+            </label>
+            <label class="select-field" for="filter-dataset">
+              <span>Dataset</span>
+              <select id="filter-dataset"></select>
+            </label>
+            <label class="select-field" for="filter-department">
+              <span>Department</span>
+              <select id="filter-department"></select>
+            </label>
+            <button class="btn btn-ghost btn-sm" type="button" id="filter-reset">Reset</button>
+          </div>
+          <div class="active-filters" id="active-filters"></div>
+          <div class="table-meta">
+            <span id="record-count-label">Loading records&hellip;</span>
+            <span class="micro-note" id="record-page-label"></span>
+          </div>
+          <div class="table-wrap">
+            <table class="records-table" aria-describedby="record-count-label">
+              <thead>
+                <tr>
+                  <th scope="col">Record</th>
+                  <th scope="col">Department</th>
+                  <th scope="col">Dataset</th>
+                  <th scope="col">Category</th>
+                  <th scope="col">Coordinates</th>
+                  <th scope="col">Completeness</th>
+                  <th scope="col">Source date</th>
+                  <th scope="col"><span class="sr-only">Open</span></th>
+                </tr>
+              </thead>
+              <tbody id="records-body"></tbody>
+            </table>
+          </div>
+          <div class="pagination" id="pagination"></div>
+        </article>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <strong>CivicLens</strong> <span>· Making government data accessible, understandable and actionable.</span>
+      </div>
+      <div class="footer-meta" id="footer-meta"></div>
+    </div>
+  </footer>
+
+  <!-- Record detail drawer -->
+  <div id="drawer-backdrop" class="drawer-backdrop hidden"></div>
+  <aside id="record-drawer" class="drawer" role="dialog" aria-modal="true" aria-labelledby="drawer-title" aria-hidden="true">
+    <div class="drawer-head">
+      <div>
+        <span class="eyebrow">Integrated record</span>
+        <h2 id="drawer-title">Record details</h2>
+      </div>
+      <button class="icon-btn" type="button" id="drawer-close" aria-label="Close record details">&times;</button>
+    </div>
+    <div class="drawer-body" id="drawer-body"></div>
+  </aside>
+
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+  <script src="/static/app.js" defer></script>
+</body>
+</html>

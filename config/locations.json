@@ -1,0 +1,27 @@
+{
+  "locations": [
+    {
+      "location_id": "LOC-AP-KUR-ADONI",
+      "name": "Adoni",
+      "type": "town",
+      "mandal": "Adoni",
+      "district": "Kurnool",
+      "state": "Andhra Pradesh",
+      "country": "India",
+      "pincodes": ["518301", "518302"],
+      "latitude": 15.62614,
+      "longitude": 77.27237,
+      "bbox": [77.2323701, 15.5861417, 77.3123701, 15.6661417],
+      "aliases": [
+        "adoni",
+        "adoni mandal",
+        "adoni municipality",
+        "adoni town",
+        "adoni, kurnool",
+        "adoni, andhra pradesh",
+        "adoni, ap"
+      ],
+      "notes": "Pilot location. Bounding box is taken from the supplied archive metadata (south, west, north, east converted to GeoJSON order)."
+    }
+  ]
+}
