@@ -1,0 +1,13 @@
+osm_type,osm_id,name,amenity,healthcare,operator,operator_type,phone,website,addr_street,addr_city,addr_postcode,opening_hours,emergency,beds,latitude,longitude
+node,13260754722,sri chaitanya school,school,,,,,,,,,,,,15.6182031,77.2896814
+node,13260754791,Sai College,college,,,,,,,,,,,,15.6227604,77.2801574
+node,13260890920,,college,,,,,,,,,,,,15.6192632,77.2775327
+node,13260890973,"St,Joseph school",school,,,,,,,,,,,,15.6225827,77.284217
+node,13260890994,Balaji college,college,,,,,,,,,,,,15.6364064,77.2866558
+node,13260891000,Jyothirmayi degree college,college,,,,,,,,,,,,15.6360438,77.2867282
+node,13260891047,,school,,,,,,,,,,,,15.6125929,77.2760179
+node,13261034095,National college,college,,,,,,,,,,,,15.6188033,77.2844921
+way,1349482570,"Arts and Science College , Adoni",college,,,,,,,,,,,,15.6290242,77.2915172
+way,1445335332,,school,,,,,,,,,,,,15.6213857,77.2745802
+way,1445351367,govt girl's school,school,,,,,,,,,,,,15.6189776,77.2783381
+way,1445351375,,college,,,,,,,,,,,,15.6309539,77.2871819

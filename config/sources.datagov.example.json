@@ -1,0 +1,40 @@
+{
+  "_comment": "TEMPLATE: Copy a block into config/sources.json, replace placeholders with a real data.gov.in resource, then run: python -m civiclens build --only my_dataset. Set DATA_GOV_IN_API_KEY in your environment. This example is disabled and is NOT ingested.",
+  "sources": [
+    {
+      "dataset_id": "my_datagov_dataset",
+      "title": "Example data.gov.in resource",
+      "description": "Official data.gov.in resource ingested through the REST API.",
+      "enabled": false,
+      "connector": "data_gov_in",
+      "resource_id": "REPLACE-WITH-RESOURCE-ID",
+      "api_key_env": "DATA_GOV_IN_API_KEY",
+      "base_url": "https://api.data.gov.in/resource",
+      "page_size": 1000,
+      "max_records": 50000,
+      "timeout_seconds": 30,
+      "max_retries": 3,
+      "extra_params": {},
+      "department_id": "DEP-MUN",
+      "location_id": "LOC-AP-KUR-ADONI",
+      "sector": "Urban Services",
+      "source_name": "data.gov.in",
+      "source_url": "https://www.data.gov.in/resource/REPLACE-WITH-RESOURCE-ID",
+      "license": "Government Open Data License - India (verify on resource page)",
+      "update_frequency_days": 30,
+      "id_strategy": "auto",
+      "field_map": {
+        "source_record_id": "REPLACE_WITH_ID_COLUMN",
+        "name": "REPLACE_WITH_NAME_COLUMN",
+        "category": "REPLACE_WITH_CATEGORY_COLUMN",
+        "latitude": "REPLACE_WITH_LATITUDE_COLUMN",
+        "longitude": "REPLACE_WITH_LONGITUDE_COLUMN",
+        "source_updated_at": "REPLACE_WITH_DATE_COLUMN_IF_ANY"
+      },
+      "required": ["source_record_id", "category", "latitude", "longitude"],
+      "recommended": ["name", "address"],
+      "date_dayfirst": true,
+      "notes": "Verify licence, field meanings and department/location before enabling."
+    }
+  ]
+}

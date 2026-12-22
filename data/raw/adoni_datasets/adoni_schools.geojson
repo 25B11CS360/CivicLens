@@ -1,0 +1,329 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.2896814,
+          15.6182031
+        ]
+      },
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 13260754722,
+        "name": "sri chaitanya school",
+        "amenity": "school",
+        "healthcare": "",
+        "operator": "",
+        "operator_type": "",
+        "phone": "",
+        "website": "",
+        "addr_street": "",
+        "addr_city": "",
+        "addr_postcode": "",
+        "opening_hours": "",
+        "emergency": "",
+        "beds": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.2801574,
+          15.6227604
+        ]
+      },
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 13260754791,
+        "name": "Sai College",
+        "amenity": "college",
+        "healthcare": "",
+        "operator": "",
+        "operator_type": "",
+        "phone": "",
+        "website": "",
+        "addr_street": "",
+        "addr_city": "",
+        "addr_postcode": "",
+        "opening_hours": "",
+        "emergency": "",
+        "beds": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.2775327,
+          15.6192632
+        ]
+      },
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 13260890920,
+        "name": "",
+        "amenity": "college",
+        "healthcare": "",
+        "operator": "",
+        "operator_type": "",
+        "phone": "",
+        "website": "",
+        "addr_street": "",
+        "addr_city": "",
+        "addr_postcode": "",
+        "opening_hours": "",
+        "emergency": "",
+        "beds": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.284217,
+          15.6225827
+        ]
+      },
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 13260890973,
+        "name": "St,Joseph school",
+        "amenity": "school",
+        "healthcare": "",
+        "operator": "",
+        "operator_type": "",
+        "phone": "",
+        "website": "",
+        "addr_street": "",
+        "addr_city": "",
+        "addr_postcode": "",
+        "opening_hours": "",
+        "emergency": "",
+        "beds": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.2866558,
+          15.6364064
+        ]
+      },
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 13260890994,
+        "name": "Balaji college",
+        "amenity": "college",
+        "healthcare": "",
+        "operator": "",
+        "operator_type": "",
+        "phone": "",
+        "website": "",
+        "addr_street": "",
+        "addr_city": "",
+        "addr_postcode": "",
+        "opening_hours": "",
+        "emergency": "",
+        "beds": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.2867282,
+          15.6360438
+        ]
+      },
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 13260891000,
+        "name": "Jyothirmayi degree college",
+        "amenity": "college",
+        "healthcare": "",
+        "operator": "",
+        "operator_type": "",
+        "phone": "",
+        "website": "",
+        "addr_street": "",
+        "addr_city": "",
+        "addr_postcode": "",
+        "opening_hours": "",
+        "emergency": "",
+        "beds": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.2760179,
+          15.6125929
+        ]
+      },
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 13260891047,
+        "name": "",
+        "amenity": "school",
+        "healthcare": "",
+        "operator": "",
+        "operator_type": "",
+        "phone": "",
+        "website": "",
+        "addr_street": "",
+        "addr_city": "",
+        "addr_postcode": "",
+        "opening_hours": "",
+        "emergency": "",
+        "beds": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.2844921,
+          15.6188033
+        ]
+      },
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 13261034095,
+        "name": "National college",
+        "amenity": "college",
+        "healthcare": "",
+        "operator": "",
+        "operator_type": "",
+        "phone": "",
+        "website": "",
+        "addr_street": "",
+        "addr_city": "",
+        "addr_postcode": "",
+        "opening_hours": "",
+        "emergency": "",
+        "beds": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.2915172,
+          15.6290242
+        ]
+      },
+      "properties": {
+        "osm_type": "way",
+        "osm_id": 1349482570,
+        "name": "Arts and Science College , Adoni",
+        "amenity": "college",
+        "healthcare": "",
+        "operator": "",
+        "operator_type": "",
+        "phone": "",
+        "website": "",
+        "addr_street": "",
+        "addr_city": "",
+        "addr_postcode": "",
+        "opening_hours": "",
+        "emergency": "",
+        "beds": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.2745802,
+          15.6213857
+        ]
+      },
+      "properties": {
+        "osm_type": "way",
+        "osm_id": 1445335332,
+        "name": "",
+        "amenity": "school",
+        "healthcare": "",
+        "operator": "",
+        "operator_type": "",
+        "phone": "",
+        "website": "",
+        "addr_street": "",
+        "addr_city": "",
+        "addr_postcode": "",
+        "opening_hours": "",
+        "emergency": "",
+        "beds": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.2783381,
+          15.6189776
+        ]
+      },
+      "properties": {
+        "osm_type": "way",
+        "osm_id": 1445351367,
+        "name": "govt girl's school",
+        "amenity": "school",
+        "healthcare": "",
+        "operator": "",
+        "operator_type": "",
+        "phone": "",
+        "website": "",
+        "addr_street": "",
+        "addr_city": "",
+        "addr_postcode": "",
+        "opening_hours": "",
+        "emergency": "",
+        "beds": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.2871819,
+          15.6309539
+        ]
+      },
+      "properties": {
+        "osm_type": "way",
+        "osm_id": 1445351375,
+        "name": "",
+        "amenity": "college",
+        "healthcare": "",
+        "operator": "",
+        "operator_type": "",
+        "phone": "",
+        "website": "",
+        "addr_street": "",
+        "addr_city": "",
+        "addr_postcode": "",
+        "opening_hours": "",
+        "emergency": "",
+        "beds": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+osm_type,osm_id,name,amenity,healthcare,operator,operator_type,phone,website,addr_street,addr_city,addr_postcode,opening_hours,emergency,beds,latitude,longitude
+node,6761066116,Desai Nursing Home,hospital,,,,253703,,,,518301,24/7,,,15.6207094,77.2823676
+node,6768265316,Aditya Nursing Home,hospital,,,,08512231006; 230792;,https://www.adityanursinghome.com/,,,518302,24/7,,,15.6306698,77.2852302
+node,6782151648,Krishna Hospital - Kurnool,hospital,,,,8512250739,,,,518301,24/7,,,15.6210956,77.2782974
+node,7813207032,Padmavathi Hospital,hospital,,,,,,,,518301,,,,15.6241774,77.2685603
+node,7813207033,Sanjeevi Poly Clinic,clinic,,,,,,,,518301,,,,15.621732,77.280682
+node,7813207034,Usha Sree Hospital,hospital,,,,,,,,518301,,,,15.6253466,77.276432
+node,7813207041,Government Hospital,hospital,,,,,,,,518301,,,,15.62324,77.268992
+node,7813207049,Sai Kiran Polyclinic,clinic,,,,,,,,518301,,,,15.620085,77.281625
+node,7813207051,Sree Sai Krishna Eye Hospital,hospital,,,,,,,,518301,,,,15.6225433,77.2768782
+node,7813207056,Holy Evan's ENT Hospital,hospital,,,,,,,,518301,,,,15.6221229,77.2816262
+node,7813207057,Prasad ENT Care,clinic,,,,,,,,518301,,,,15.6236461,77.2795119
+node,7813207059,Priya Eye Clinic,clinic,,,,,,,,518301,,,,15.6225109,77.2766129
+node,7813207060,Shakti Nursing Home,hospital,,,,,,,,518301,,,,15.6292852,77.2837957
+node,7813207063,Radhalakshmi Children's Nursing Home,hospital,,,,,,,,518301,,,,15.622471,77.275027
+node,7813207065,Noble Care Hospitals,hospital,,,,,,,,518301,,,,15.6233308,77.2798736
+node,7813207067,Sree Teja Nursing Home,hospital,,,,,,,,518301,,,,15.619095,77.28411
+node,7813207068,Vamshi Chaitanya Nursing Home,hospital,,,,,,,,518301,,,,15.619524,77.282467
+node,7813207077,Ojas Ayurveda And Panchakarma Hospital,hospital,,,,,,,,518301,,,,15.622151,77.28161
+node,7813207083,Aswini Priya Nursing Home,hospital,,,,,,,,518301,,,,15.622247,77.281412
+node,7813207084,Mother and Child Hospital,hospital,,,,,,,,518301,,,,15.623102,77.277419
+node,7813207085,Krishna Gopal Hospital,hospital,,,,,,,,518301,,,,15.620999,77.277761
+node,7813207086,Devi Nursing Home,hospital,,,,,,,,518301,,,,15.626017,77.28085
+node,7813207088,Sai Nursing Home,hospital,,,,,,,,518301,,,,15.622435,77.278682
+node,7813207090,Pooja Nursing Home,hospital,,,,,,,,518301,,,,15.622279,77.281613
+node,7813207092,Akshara Clinic,clinic,,,,,,,,518301,,,,15.62241,77.278503
+node,7813207093,Dr. Mallikarjuna First Aid Centre,clinic,,,,,,,,518301,,,,15.632103,77.275793
+node,7813207095,H.R. Hospital,hospital,,,,,,,,518301,,,,15.625632,77.276132
+node,7813207097,Vijay Ortho & Trauma Clinic,clinic,,,,,,,,518301,,,,15.6217918,77.2695643
+node,7813207098,Dr. Rajeswari,doctors,,,,,,,,518301,,,,15.6215255,77.2824348
+node,7813207100,Sasha Nursing Home,hospital,,,,,,,,518301,,,,15.622801,77.279977
+node,7813207101,Cure Well Hospital,hospital,,,,,,,,518301,,,,15.626443,77.271728
+node,7813207102,Dr. Md. Abdul Kaleem,doctors,,,,,,,,518301,,,,15.633745,77.2870194
+node,7813207107,Dr. Gopinat Children Hospital,hospital,,,,,,,,518301,,,,15.626425,77.281056
+node,7813207108,JS Clinic,clinic,,,,,,,,518301,,,,15.616816,77.285194
+node,7813207110,Gouse Hospital,hospital,,,,,,,,518301,,,,15.6236805,77.2775382
+node,7813207117,Vijaya Lakshmi Nursing Home,hospital,,,,,,,,518301,,,,15.619807,77.282699
+node,7813207118,Chekuri Nursing Home,hospital,,,,,,,,518301,,,,15.622462,77.281619
+node,7813207122,Balaji Nursing Home,hospital,,,,,,,,518301,,,,15.6231264,77.2801314
+node,13260754781,madhu hospital,hospital,hospital,,,,,,,,,,,15.621667,77.2777508
+node,13260754782,Bavana Hospital,hospital,hospital,,,,,,,,,,,15.6214519,77.2779726

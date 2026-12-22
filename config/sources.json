@@ -1,0 +1,110 @@
+{
+  "sources": [
+    {
+      "dataset_id": "adoni_roads",
+      "title": "Adoni Road Network",
+      "description": "Road centrelines from OpenStreetMap with road class, surface, lane and bridge attributes.",
+      "enabled": true,
+      "path": "data/raw/adoni_datasets/adoni_roads.geojson",
+      "source_format": "geojson",
+      "department_id": "DEP-PWD",
+      "location_id": "LOC-AP-KUR-ADONI",
+      "sector": "Roads",
+      "source_name": "OpenStreetMap (via Overpass API)",
+      "source_url": "https://www.openstreetmap.org/",
+      "license": "ODbL 1.0",
+      "update_frequency_days": 90,
+      "id_strategy": "source",
+      "field_map": {
+        "source_record_id": "osm_id",
+        "name": "name",
+        "category": "highway",
+        "latitude": "mid_lat",
+        "longitude": "mid_lon"
+      },
+      "required": ["source_record_id", "category", "latitude", "longitude"],
+      "recommended": ["name", "surface", "lanes", "ref", "maxspeed"],
+      "quality_fields": [
+        "name", "category", "surface", "lanes", "oneway", "ref",
+        "maxspeed", "bridge", "width", "latitude", "longitude"
+      ],
+      "exclude_metrics": [
+        "osm_id", "osm_type", "latitude", "longitude",
+        "start_lat", "start_lon", "mid_lat", "mid_lon", "end_lat", "end_lon"
+      ],
+      "notes": "Dataset is an OpenStreetMap sample, not an official PWD extract. Department, location and category mappings are reviewed dataset-level mappings. The archive supplies no publish/update date, so freshness is unknown. Geometry is retained."
+    },
+    {
+      "dataset_id": "adoni_hospitals",
+      "title": "Adoni Hospitals & Clinics",
+      "description": "Hospitals, clinics and doctors' facilities with location and contact details where available.",
+      "enabled": true,
+      "path": "data/raw/adoni_datasets/adoni_hospitals.geojson",
+      "source_format": "geojson",
+      "department_id": "DEP-HLT",
+      "location_id": "LOC-AP-KUR-ADONI",
+      "sector": "Health",
+      "source_name": "OpenStreetMap (via Overpass API)",
+      "source_url": "https://www.openstreetmap.org/",
+      "license": "ODbL 1.0",
+      "update_frequency_days": 90,
+      "id_strategy": "source",
+      "field_map": {
+        "source_record_id": "osm_id",
+        "name": "name",
+        "category": "amenity",
+        "address": "addr_street",
+        "pincode": "addr_postcode",
+        "latitude": "latitude",
+        "longitude": "longitude"
+      },
+      "required": ["source_record_id", "name", "category", "latitude", "longitude"],
+      "recommended": ["phone", "website", "opening_hours", "address", "pincode"],
+      "quality_fields": [
+        "name", "category", "operator", "phone", "website", "address",
+        "pincode", "opening_hours", "emergency", "beds", "latitude", "longitude"
+      ],
+      "exclude_metrics": [
+        "osm_id", "osm_type", "latitude", "longitude", "amenity", "name",
+        "addr_street", "addr_postcode"
+      ],
+      "notes": "Dataset is an OpenStreetMap sample, not an official Health Department extract. Department and location are reviewed dataset-level mappings. No source update date is supplied, so freshness is unknown."
+    },
+    {
+      "dataset_id": "adoni_schools",
+      "title": "Adoni Schools & Colleges",
+      "description": "Schools and colleges with location details where available.",
+      "enabled": true,
+      "path": "data/raw/adoni_datasets/adoni_schools.geojson",
+      "source_format": "geojson",
+      "department_id": "DEP-EDU",
+      "location_id": "LOC-AP-KUR-ADONI",
+      "sector": "Education",
+      "source_name": "OpenStreetMap (via Overpass API)",
+      "source_url": "https://www.openstreetmap.org/",
+      "license": "ODbL 1.0",
+      "update_frequency_days": 90,
+      "id_strategy": "source",
+      "field_map": {
+        "source_record_id": "osm_id",
+        "name": "name",
+        "category": "amenity",
+        "address": "addr_street",
+        "pincode": "addr_postcode",
+        "latitude": "latitude",
+        "longitude": "longitude"
+      },
+      "required": ["source_record_id", "category", "latitude", "longitude"],
+      "recommended": ["name", "address", "pincode"],
+      "quality_fields": [
+        "name", "category", "operator", "phone", "website", "address",
+        "pincode", "opening_hours", "latitude", "longitude"
+      ],
+      "exclude_metrics": [
+        "osm_id", "osm_type", "latitude", "longitude", "amenity", "name",
+        "addr_street", "addr_postcode"
+      ],
+      "notes": "Dataset is an OpenStreetMap sample, not an official Education Department extract. Four facilities have no name in the source; they are retained with a missing-name gap because name is recommended rather than required. No source update date is supplied."
+    }
+  ]
+}
